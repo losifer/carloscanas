@@ -13,7 +13,6 @@
       --plum: #66206b;
       --indigo: #6a3a9e;
       --ink: #f4ecff;
-      --rule: rgba(244, 236, 255, 0.28);
       --font-title: "STIX Two Text", Georgia, serif;
       --font-body: "Roboto Serif", Georgia, serif;
       --gutter: 1vw; /* 1% padding around content */
@@ -29,47 +28,6 @@
       background: radial-gradient(120% 120% at 30% 20%, var(--indigo) 0%, var(--plum) 45%, var(--plum-deep) 100%);
       color: var(--ink);
       font-family: var(--font-body);
-    }
-    .site-nav {
-      position: fixed;
-      top: 0;
-      left: var(--gutter);
-      right: var(--gutter);
-      z-index: 2;
-      display: flex;
-      justify-content: flex-end;
-      padding: var(--gutter);
-      border-bottom: 1px solid var(--rule);
-    }
-    .site-nav ul {
-      display: flex;
-      align-items: center;
-      list-style: none;
-      font-family: var(--font-body);
-      font-size: 0.8125rem;
-      font-weight: 300;
-      letter-spacing: 0.04em;
-    }
-    .site-nav li + li::before {
-      content: "|";
-      margin: 0 14px;
-      opacity: 0.45;
-    }
-    .site-nav a {
-      color: var(--ink);
-      text-decoration: none;
-      opacity: 0.85;
-      transition: opacity 0.2s;
-    }
-    .site-nav a:hover,
-    .site-nav a:focus-visible {
-      opacity: 1;
-      text-decoration: underline;
-      text-underline-offset: 4px;
-      text-decoration-thickness: 1px;
-    }
-    @media (max-width: 480px) {
-      .site-nav li + li::before { margin: 0 10px; }
     }
     canvas#satin {
       position: fixed;
@@ -113,13 +71,6 @@
 </head>
 <body>
   <canvas id="satin" aria-hidden="true"></canvas>
-  <nav class="site-nav" aria-label="Main">
-    <ul>
-      <li><a href="#about">About me</a></li>
-      <li><a href="#work">Work</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </nav>
   <main class="hero">
     <div>
       <h1>Carlos Cañas</h1>
