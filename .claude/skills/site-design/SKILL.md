@@ -1,6 +1,6 @@
 ---
 name: site-design
-description: Design system for the Carlos Cañas site — typography (STIX Two Text for titles, Roboto Serif for content), plum satin palette, and the top navigation pattern. Use whenever adding or changing pages, sections, components, text styles, or colors on this site.
+description: Design system for the Carlos Cañas site — typography (STIX Two Text for titles, Roboto Serif for content), plum satin palette. Use whenever adding or changing pages, sections, components, text styles, or colors on this site.
 ---
 
 # Carlos Cañas site design
@@ -11,8 +11,8 @@ Follow these rules for every page and component on this site. The reference impl
 
 | Role | Font | Notes |
 |---|---|---|
-| Titles (h1–h3, hero name, section headings) | **STIX Two Text**, weight 400 | Reserved for titles only. Never use it for body copy, nav or UI labels. |
-| Content (body text, nav, buttons, captions, forms) | **Roboto Serif**, weights 300–500 | Default font for everything that is not a title. |
+| Titles (h1–h3, hero name, section headings) | **STIX Two Text**, weight 400 | Reserved for titles only. Never use it for body copy or UI labels. |
+| Content (body text, buttons, captions, forms) | **Roboto Serif**, weights 300–500 | Default font for everything that is not a title. |
 
 - Load both from Google Fonts in one request:
   ```html
@@ -37,20 +37,13 @@ Plum-dominant, with violet only as a subtle accent — avoid drifting toward blu
 --plum:      #66206b;  /* main plum */
 --indigo:    #6a3a9e;  /* soft violet accent (name kept for history) */
 --ink:       #f4ecff;  /* text on plum */
---rule:      rgba(244, 236, 255, 0.28);  /* 1px dividers */
 ```
 
 The WebGL satin background in `index.html` uses matching shader constants (`PLUM_DEEP`, `PLUM`, `BLUEVIOLET`, `SHEEN`). If you change the palette, update both the CSS variables and the shader constants.
 
 ## Navigation
 
-- Fixed at the top, full width, links aligned **right**.
-- Items: `About me | Work | Contact`, separated by a dimmed `|` (CSS `li + li::before`, not literal text in the HTML).
-- Small type: Roboto Serif, `0.8125rem`, weight 300, `letter-spacing: 0.04em`, color `var(--ink)`.
-- Flush to the top (`top: 0`), inset left and right by a 1% margin (`left/right: var(--gutter)`), so neither the links nor the line touch the side edges.
-- `border-bottom: 1px solid var(--rule)` spanning the nav's width (edge to edge minus the margin).
-- Hover/focus: full opacity and a 1px underline offset 4px.
-- Padding `var(--gutter)`.
+- The site has no navigation menu. A top nav (About me | Work | Contact) was tried and removed; don't add one back unless asked.
 
 ## Hero
 
